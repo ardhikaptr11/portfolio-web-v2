@@ -288,7 +288,7 @@ const Experience = ({ data }: { data: IExperience[] }) => {
           <table className="mt-1 border-separate border-spacing-x-4 font-mono text-sm opacity-80">
             <tbody>
               {HELP_LINES.map((item, index) => (
-                <tr key={item.index} className="align-top">
+                <tr key={index} className="align-top">
                   <td className="font-bold text-teal-400">
                     {item.command}
                   </td>
