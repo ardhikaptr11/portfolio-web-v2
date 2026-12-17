@@ -277,7 +277,7 @@ const Experience = ({ data }: { data: IExperience[] }) => {
         { command: "cat -a", description: `${t("terminal.helpLines.help2")}` },
         {
           command: "cat [slug].tsx",
-          d: `${t("terminal.helpLines.help3")}`,
+          description: `${t("terminal.helpLines.help3")}`,
         },
         { command: "clear", description: `${t("terminal.helpLines.help4")}` },
       ];
@@ -287,12 +287,12 @@ const Experience = ({ data }: { data: IExperience[] }) => {
         content: (
           <table className="mt-1 border-separate border-spacing-x-4 font-mono text-sm opacity-80">
             <tbody>
-              {HELP_LINES.map((item) => (
-                <tr key={item.command} className="align-top">
+              {HELP_LINES.map((item, index) => (
+                <tr key={item.index} className="align-top">
                   <td className="font-bold text-teal-400">
-                    {item.description}
+                    {item.command}
                   </td>
-                  <td className="text-cyan-100/70">: {item.d}</td>
+                  <td className="text-cyan-100/70">: {item.description}</td>
                 </tr>
               ))}
             </tbody>
